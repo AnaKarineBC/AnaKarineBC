@@ -4,10 +4,10 @@ Seja bem-vindo(a) ao meu perfil!
 Sou curiosa por natureza e gosto de entender como as coisas funcionam por trás dos sistemas.  
 Sempre que aparece um problema, tento ir além da correção: quero entender a causa, o fluxo e o contexto.
 
-Atualmente atuo com monitoria de sistemas no ambiente financeiro (PIX / SPB) e uso este espaço para estudar, testar ideias e praticar desenvolvimento.
+Atualmente atuo como Analista no BTG Pactual e uso este espaço para estudar, testar ideias e praticar desenvolvimento.
 
 - 📚 Sempre aprendendo algo novo  
-- 🔍 Interesso-me por sistemas, dados e desenvolvimento  
+- 🔍 Interesso-me por sistemas financeiros e desenvolvimento  
 - 📩 Contato: **anakarinecardoso@hotmail.com**
 
 🎓 **Formação**  
